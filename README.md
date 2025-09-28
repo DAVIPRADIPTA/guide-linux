@@ -143,5 +143,40 @@ nvm install 20
 Step 4 Mengubah versi
 ```
 nvm use 20
+nvm use 18
 ```
 Step 5 
+```
+node -v
+npm -v
+```
+Tambahan 
+```
+nvm ls //untuk melihat versi node yang telah terinstal
+nvm current // unutk melihat versi node yang sedang aktiv
+nvm uninstall 20 // menghapus node versi tertentu
+```
+## install vs code 
+Step 1 install dependensi
+```
+sudo apt install apt-transport-https curl gpg -y
+```
+Step 2 Tambahkan GPG key Microsoft
+```
+curl -fsSL https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/microsoft.gpg > /dev/null
+```
+Step 3 Tambahkan repo vs code
+```
+echo "deb [arch=amd64 signed-by=/etc/apt/trusted.gpg.d/microsoft.gpg] \
+https://packages.microsoft.com/repos/code stable main" \
+| sudo tee /etc/apt/sources.list.d/vscode.list
+```
+Step 4 Update package list
+```
+sudo apt update
+```
+Step 5 install vs code 
+```
+sudo apt install code -y
+```
+
